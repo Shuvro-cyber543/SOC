@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Saved incident decisions and secrets
+data/state/
+.env
+.streamlit/secrets.toml
+
+# System files and archives
+.DS_Store
+Thumbs.db
+*.log
+*.zip

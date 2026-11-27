@@ -1,0 +1,179 @@
+timestamp,host,event_type,username,source_ip,message
+2026-11-25 00:18:50,DB-01,system_error,t.chowdhury,,Disk latency warning
+2026-11-25 06:19:39,FILE-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-25 07:03:26,DC-01,service_start,r.karim,,Scheduled backup service started
+2026-11-25 07:27:26,VPN-01,software_update,j.smith,,Security updates installed
+2026-11-25 08:16:01,WEB-01,logout,f.ahmed,,User session closed
+2026-11-25 08:22:51,DC-01,logout,f.ahmed,,User session closed
+2026-11-25 08:43:18,WEB-01,software_update,a.rahman,,Security updates installed
+2026-11-25 08:45:25,DB-01,software_update,n.akter,,Security updates installed
+2026-11-25 08:46:07,WEB-01,software_update,n.akter,,Security updates installed
+2026-11-25 08:49:57,FILE-01,service_start,j.smith,,Scheduled backup service started
+2026-11-25 08:50:49,FILE-01,software_update,j.smith,,Security updates installed
+2026-11-25 09:09:11,WEB-01,logout,j.smith,,User session closed
+2026-11-25 09:21:27,DB-01,software_update,f.ahmed,,Security updates installed
+2026-11-25 09:27:42,WEB-01,system_error,s.hossain,,Disk latency warning
+2026-11-25 09:29:52,VPN-01,system_error,t.chowdhury,,Disk latency warning
+2026-11-25 10:00:38,DC-01,system_error,t.chowdhury,,Disk latency warning
+2026-11-25 10:07:56,VPN-01,system_error,r.karim,,Disk latency warning
+2026-11-25 10:24:22,DC-01,software_update,a.rahman,,Security updates installed
+2026-11-25 10:27:10,DC-01,logout,r.karim,,User session closed
+2026-11-25 10:40:58,DC-01,logout,r.karim,,User session closed
+2026-11-25 10:49:18,FILE-01,system_error,n.akter,,Disk latency warning
+2026-11-25 11:12:15,FILE-01,system_error,m.islam,,Disk latency warning
+2026-11-25 11:21:59,FILE-01,software_update,m.islam,,Security updates installed
+2026-11-25 11:38:32,VPN-01,service_start,j.smith,,Scheduled backup service started
+2026-11-25 11:42:43,DB-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-25 11:43:43,VPN-01,logout,n.akter,,User session closed
+2026-11-25 11:46:02,WEB-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-25 12:10:50,FILE-01,logout,r.karim,,User session closed
+2026-11-25 12:28:34,DC-01,service_start,s.hossain,,Scheduled backup service started
+2026-11-25 12:29:38,DC-01,service_start,t.chowdhury,,Scheduled backup service started
+2026-11-25 12:57:22,WEB-01,service_start,r.karim,,Scheduled backup service started
+2026-11-25 13:05:10,FILE-01,system_error,r.karim,,Disk latency warning
+2026-11-25 13:28:25,DC-01,software_update,j.smith,,Security updates installed
+2026-11-25 13:33:00,DB-01,system_error,f.ahmed,,Disk latency warning
+2026-11-25 13:36:38,WEB-01,service_start,s.hossain,,Scheduled backup service started
+2026-11-25 13:54:26,WEB-01,service_start,m.islam,,Scheduled backup service started
+2026-11-25 14:14:49,DB-01,service_start,n.akter,,Scheduled backup service started
+2026-11-25 14:20:14,FILE-01,service_start,s.hossain,,Scheduled backup service started
+2026-11-25 15:03:56,WEB-01,software_update,j.smith,,Security updates installed
+2026-11-25 15:06:02,DB-01,system_error,n.akter,,Disk latency warning
+2026-11-25 15:36:10,DB-01,software_update,n.akter,,Security updates installed
+2026-11-25 15:41:16,DB-01,logout,f.ahmed,,User session closed
+2026-11-25 15:44:09,WEB-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-25 15:44:38,WEB-01,software_update,t.chowdhury,,Security updates installed
+2026-11-25 15:52:50,DC-01,software_update,m.islam,,Security updates installed
+2026-11-25 16:06:03,FILE-01,service_start,j.smith,,Scheduled backup service started
+2026-11-25 16:10:25,DC-01,software_update,s.hossain,,Security updates installed
+2026-11-25 16:14:46,DB-01,service_start,s.hossain,,Scheduled backup service started
+2026-11-25 16:29:10,DC-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-25 16:30:16,DB-01,service_start,s.hossain,,Scheduled backup service started
+2026-11-25 17:03:27,DC-01,system_error,s.hossain,,Disk latency warning
+2026-11-25 17:21:12,DB-01,system_error,t.chowdhury,,Disk latency warning
+2026-11-25 17:30:03,VPN-01,system_error,s.hossain,,Disk latency warning
+2026-11-25 17:30:23,DC-01,system_error,n.akter,,Disk latency warning
+2026-11-25 18:07:43,DC-01,service_start,t.chowdhury,,Scheduled backup service started
+2026-11-25 19:10:30,VPN-01,software_update,r.karim,,Security updates installed
+2026-11-25 19:54:20,FILE-01,logout,r.karim,,User session closed
+2026-11-25 20:35:35,DC-01,logout,r.karim,,User session closed
+2026-11-25 21:17:07,FILE-01,logout,m.islam,,User session closed
+2026-11-25 23:34:40,FILE-01,system_error,m.islam,,Disk latency warning
+2026-11-26 06:16:02,WEB-01,system_error,f.ahmed,,Disk latency warning
+2026-11-26 06:19:19,VPN-01,system_error,f.ahmed,,Disk latency warning
+2026-11-26 07:31:07,DC-01,service_start,r.karim,,Scheduled backup service started
+2026-11-26 08:01:08,DB-01,service_start,a.rahman,,Scheduled backup service started
+2026-11-26 08:02:49,DC-01,system_error,s.hossain,,Disk latency warning
+2026-11-26 08:06:22,DC-01,system_error,s.hossain,,Disk latency warning
+2026-11-26 08:36:33,FILE-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-26 08:54:34,WEB-01,logout,m.islam,,User session closed
+2026-11-26 09:00:02,DB-01,system_error,s.hossain,,Disk latency warning
+2026-11-26 09:00:05,VPN-01,system_error,f.ahmed,,Disk latency warning
+2026-11-26 09:20:41,DB-01,logout,m.islam,,User session closed
+2026-11-26 09:21:56,DC-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-26 09:23:18,DC-01,system_error,m.islam,,Disk latency warning
+2026-11-26 09:32:21,DC-01,system_error,f.ahmed,,Disk latency warning
+2026-11-26 09:32:39,WEB-01,service_start,r.karim,,Scheduled backup service started
+2026-11-26 09:46:44,VPN-01,software_update,t.chowdhury,,Security updates installed
+2026-11-26 09:52:43,VPN-01,logout,n.akter,,User session closed
+2026-11-26 10:13:18,DB-01,software_update,t.chowdhury,,Security updates installed
+2026-11-26 10:22:38,VPN-01,logout,s.hossain,,User session closed
+2026-11-26 10:23:08,FILE-01,system_error,f.ahmed,,Disk latency warning
+2026-11-26 10:27:33,DB-01,service_start,r.karim,,Scheduled backup service started
+2026-11-26 10:42:45,WEB-01,logout,n.akter,,User session closed
+2026-11-26 10:43:37,WEB-01,system_error,a.rahman,,Disk latency warning
+2026-11-26 10:52:23,FILE-01,software_update,t.chowdhury,,Security updates installed
+2026-11-26 11:01:19,DB-01,software_update,t.chowdhury,,Security updates installed
+2026-11-26 11:30:55,FILE-01,system_error,t.chowdhury,,Disk latency warning
+2026-11-26 11:32:25,FILE-01,software_update,j.smith,,Security updates installed
+2026-11-26 11:32:27,WEB-01,software_update,t.chowdhury,,Security updates installed
+2026-11-26 11:41:15,DC-01,service_start,m.islam,,Scheduled backup service started
+2026-11-26 11:52:44,DB-01,service_start,t.chowdhury,,Scheduled backup service started
+2026-11-26 11:57:11,DB-01,service_start,t.chowdhury,,Scheduled backup service started
+2026-11-26 13:40:09,FILE-01,service_start,n.akter,,Scheduled backup service started
+2026-11-26 13:58:53,DB-01,service_start,a.rahman,,Scheduled backup service started
+2026-11-26 14:02:29,FILE-01,system_error,s.hossain,,Disk latency warning
+2026-11-26 14:14:56,DC-01,system_error,t.chowdhury,,Disk latency warning
+2026-11-26 14:27:30,DC-01,software_update,m.islam,,Security updates installed
+2026-11-26 14:35:25,DB-01,service_start,m.islam,,Scheduled backup service started
+2026-11-26 14:41:35,DC-01,service_start,m.islam,,Scheduled backup service started
+2026-11-26 14:44:29,FILE-01,service_start,j.smith,,Scheduled backup service started
+2026-11-26 15:17:25,WEB-01,system_error,f.ahmed,,Disk latency warning
+2026-11-26 15:39:58,FILE-01,service_start,j.smith,,Scheduled backup service started
+2026-11-26 15:45:38,DC-01,logout,j.smith,,User session closed
+2026-11-26 15:46:29,FILE-01,service_start,m.islam,,Scheduled backup service started
+2026-11-26 15:48:55,VPN-01,service_start,j.smith,,Scheduled backup service started
+2026-11-26 15:49:42,WEB-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-26 15:51:45,WEB-01,software_update,j.smith,,Security updates installed
+2026-11-26 15:55:50,DB-01,software_update,r.karim,,Security updates installed
+2026-11-26 16:19:33,FILE-01,software_update,a.rahman,,Security updates installed
+2026-11-26 16:32:54,DB-01,system_error,f.ahmed,,Disk latency warning
+2026-11-26 16:42:09,VPN-01,service_start,r.karim,,Scheduled backup service started
+2026-11-26 17:20:18,DB-01,logout,m.islam,,User session closed
+2026-11-26 17:25:56,DC-01,software_update,m.islam,,Security updates installed
+2026-11-26 18:26:26,WEB-01,system_error,n.akter,,Disk latency warning
+2026-11-26 18:26:40,DB-01,software_update,r.karim,,Security updates installed
+2026-11-26 19:38:08,DC-01,system_error,s.hossain,,Disk latency warning
+2026-11-26 20:17:59,FILE-01,logout,r.karim,,User session closed
+2026-11-26 20:33:41,WEB-01,software_update,m.islam,,Security updates installed
+2026-11-26 20:35:06,VPN-01,service_start,n.akter,,Scheduled backup service started
+2026-11-26 20:52:27,DB-01,service_start,s.hossain,,Scheduled backup service started
+2026-11-26 22:48:10,FILE-01,logout,a.rahman,,User session closed
+2026-11-27 02:21:00,FILE-01,privilege_escalation,admin,203.0.113.45,User admin added to the Administrators group
+2026-11-27 02:21:30,FILE-01,user_created,admin,203.0.113.45,New local account 'helpdesk2' created
+2026-11-27 02:22:50,FILE-01,audit_log_cleared,admin,203.0.113.45,Security audit log was cleared
+2026-11-27 02:49:46,DC-01,system_error,r.karim,,Disk latency warning
+2026-11-27 03:50:41,FILE-01,system_error,n.akter,,Disk latency warning
+2026-11-27 03:57:32,FILE-01,software_update,f.ahmed,,Security updates installed
+2026-11-27 05:32:55,VPN-01,software_update,r.karim,,Security updates installed
+2026-11-27 06:57:42,DC-01,service_start,r.karim,,Scheduled backup service started
+2026-11-27 08:07:57,WEB-01,service_start,n.akter,,Scheduled backup service started
+2026-11-27 08:34:28,DB-01,system_error,m.islam,,Disk latency warning
+2026-11-27 09:27:45,DB-01,logout,a.rahman,,User session closed
+2026-11-27 10:18:28,FILE-01,software_update,t.chowdhury,,Security updates installed
+2026-11-27 10:23:51,WEB-01,logout,n.akter,,User session closed
+2026-11-27 10:27:29,VPN-01,service_start,r.karim,,Scheduled backup service started
+2026-11-27 10:41:41,WEB-01,logout,f.ahmed,,User session closed
+2026-11-27 10:49:43,VPN-01,service_start,n.akter,,Scheduled backup service started
+2026-11-27 11:10:01,DB-01,service_start,r.karim,,Scheduled backup service started
+2026-11-27 11:19:09,WEB-01,logout,s.hossain,,User session closed
+2026-11-27 11:26:00,WS-07,malware_detected,t.chowdhury,,Antivirus flagged Trojan.SimulatedSample in a downloaded file
+2026-11-27 11:26:45,WS-07,security_service_stopped,SYSTEM,,Endpoint protection service stopped unexpectedly
+2026-11-27 11:53:31,FILE-01,service_start,t.chowdhury,,Scheduled backup service started
+2026-11-27 12:02:50,DB-01,service_start,r.karim,,Scheduled backup service started
+2026-11-27 12:09:55,DB-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-27 12:10:07,DB-01,logout,r.karim,,User session closed
+2026-11-27 12:15:43,WEB-01,service_start,n.akter,,Scheduled backup service started
+2026-11-27 12:21:12,WEB-01,logout,s.hossain,,User session closed
+2026-11-27 12:27:15,WEB-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-27 12:34:50,DB-01,system_error,s.hossain,,Disk latency warning
+2026-11-27 12:53:56,VPN-01,service_start,f.ahmed,,Scheduled backup service started
+2026-11-27 13:10:17,VPN-01,software_update,j.smith,,Security updates installed
+2026-11-27 13:15:38,WEB-01,software_update,s.hossain,,Security updates installed
+2026-11-27 13:17:43,FILE-01,software_update,m.islam,,Security updates installed
+2026-11-27 13:30:28,DC-01,software_update,f.ahmed,,Security updates installed
+2026-11-27 14:08:00,VPN-01,firewall_change,j.smith,,Firewall rule 'allow-any-inbound' added
+2026-11-27 14:09:08,DC-01,logout,s.hossain,,User session closed
+2026-11-27 14:40:14,VPN-01,software_update,n.akter,,Security updates installed
+2026-11-27 14:42:26,DC-01,logout,n.akter,,User session closed
+2026-11-27 14:51:55,VPN-01,service_start,m.islam,,Scheduled backup service started
+2026-11-27 15:01:16,VPN-01,logout,j.smith,,User session closed
+2026-11-27 15:57:07,VPN-01,logout,r.karim,,User session closed
+2026-11-27 16:16:18,FILE-01,system_error,n.akter,,Disk latency warning
+2026-11-27 16:55:16,DB-01,logout,n.akter,,User session closed
+2026-11-27 17:32:46,DB-01,service_start,n.akter,,Scheduled backup service started
+2026-11-27 17:45:27,VPN-01,logout,t.chowdhury,,User session closed
+2026-11-27 17:47:09,WEB-01,system_error,m.islam,,Disk latency warning
+2026-11-27 17:58:52,VPN-01,system_error,f.ahmed,,Disk latency warning
+2026-11-27 18:13:26,DB-01,service_start,r.karim,,Scheduled backup service started
+2026-11-27 18:13:33,DC-01,service_start,t.chowdhury,,Scheduled backup service started
+2026-11-27 18:38:15,DC-01,service_start,r.karim,,Scheduled backup service started
+2026-11-27 18:40:42,VPN-01,logout,t.chowdhury,,User session closed
+2026-11-27 18:47:01,VPN-01,service_start,a.rahman,,Scheduled backup service started
+2026-11-27 18:56:39,VPN-01,logout,t.chowdhury,,User session closed
+2026-11-27 18:59:16,VPN-01,system_error,t.chowdhury,,Disk latency warning
+2026-11-27 19:16:02,VPN-01,service_start,m.islam,,Scheduled backup service started
+2026-11-27 19:35:09,FILE-01,system_error,f.ahmed,,Disk latency warning
+2026-11-27 20:35:59,VPN-01,system_error,r.karim,,Disk latency warning
+2026-11-27 20:55:53,DC-01,system_error,j.smith,,Disk latency warning
+2026-11-27 21:24:40,VPN-01,service_start,f.ahmed,,Scheduled backup service started

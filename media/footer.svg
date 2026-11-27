@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90">
+<style>text{font-family:Consolas,'DejaVu Sans Mono',monospace;font-weight:700}.p{fill:none;stroke:#34d399;stroke-width:2.5;stroke-dasharray:140 900;animation:run 4s linear infinite}@keyframes run{from{stroke-dashoffset:1040}to{stroke-dashoffset:0}}</style>
+<rect width="900" height="90" rx="12" fill="#0a1120"/>
+<text x="450" y="38" text-anchor="middle" font-size="20" fill="#22d3ee">Thanks for visiting. Detect. Investigate. Respond.</text>
+<path class="p" d="M60 66H330l12-14 16 26 16-32 14 20H620l12-14 16 26 16-32 14 20H840"/>
+</svg>

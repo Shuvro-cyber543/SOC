@@ -1,0 +1,4 @@
+incident_id,created,title,severity,status,source_ip,description
+INC-H001,2026-11-25 08:40:00,Phishing email reported by staff,Medium,Resolved,192.0.2.222,SIMULATED record: user reported a fake invoice email. Sender blocked and mailbox cleaned.
+INC-H002,2026-11-25 18:05:00,Lost company laptop,High,Investigating,,SIMULATED record: laptop reported missing. Remote lock requested; disk encryption being verified.
+INC-H003,2026-11-26 11:20:00,Outdated TLS configuration on web server,Low,Open,,SIMULATED record: vulnerability scan found old TLS versions enabled on WEB-01.
